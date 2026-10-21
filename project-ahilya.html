@@ -81,7 +81,19 @@
     }
     nav a:hover { background: #f5ece2; color: var(--saffron); }
     nav a.active { color: var(--saffron); }
-    nav .has-dropdown { cursor: pointer; }
+    nav .has-dropdown {
+      cursor: pointer;
+      position: relative;
+      padding: 8px 12px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    nav .has-dropdown > a {
+      color: inherit;
+      text-decoration: none;
+    }
+    nav .has-dropdown.active > a { color: var(--saffron); }
     nav .has-dropdown .dropdown {
       display: none;
       position: absolute;
@@ -103,6 +115,7 @@
       font-size: 0.8rem;
       border-radius: 5px;
       color: #4a3328;
+      text-decoration: none;
     }
     nav .has-dropdown .dropdown li a:hover { background: #f5ece2; color: var(--saffron); }
     .btn-donate {
@@ -623,15 +636,15 @@
   <nav>
     <a href="index.html">Home</a>
     <a href="about.html">About Us</a>
-    <a href="projects.html" class="has-dropdown active">Our Projects
+    <div class="has-dropdown active"><a href="projects.html">Our Projects</a>
       <ul class="dropdown">
-        <li><a href="projects.html#project-1">Anandi Aai Anandi Bal</a></li>
+        <li><a href="projects.html#project-1">Aanandi Aai Aanandi Bal</a></li>
         <li><a href="projects.html#project-2">Thalassemia Mukt Bharat</a></li>
         <li><a href="projects.html#project-3">Cancer Awareness</a></li>
         <li><a href="project-jija.html">Project Jija — Newborn Wellbeing</a></li>
         <li><a href="project-ahilya.html">Project Ahilya — Adolescent Wellbeing</a></li>
       </ul>
-    </a>
+    </div>
     <a href="Thalassemia_detection.html">Thalassemia Detector</a>
     <a href="contact.html">Contact</a>
     <a href="donate.html" class="btn-donate">Donate</a>
@@ -831,7 +844,7 @@
     <div>
       <h4>Our Projects</h4>
       <ul>
-        <li><a href="projects.html#project-1">Anandi Aai Anandi Bal</a></li>
+        <li><a href="projects.html#project-1">Aanandi Aai Aanandi Bal</a></li>
         <li><a href="projects.html#project-2">Thalassemia Mukt Bharat</a></li>
         <li><a href="projects.html#project-3">Cancer Awareness</a></li>
         <li><a href="project-jija.html">Project Jija</a></li>

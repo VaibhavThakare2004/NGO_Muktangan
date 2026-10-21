@@ -1,6 +1,6 @@
 const projectData = [
   {
-    name: "Anandi Aai Anandi Bal",
+    name: "Aanandi Aai Aanandi Bal",
     desc: `Project is focused on improving maternal and child health outcomes. The project's goals include:
 1. Promoting early pregnancy registration
 2. Ensuring regular ANC (Antenatal Care) checkups
