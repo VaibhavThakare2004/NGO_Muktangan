@@ -42,7 +42,8 @@
 }
 </script>
 
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Mukta:wght@400;500;600;700&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap">
 <style>
 /* ── Tokens ── */
 :root {
@@ -71,7 +72,7 @@ img{max-width:100%}
 .container{width:100%;max-width:1100px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
 .section{padding:80px 0}
 .section-label{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);margin-bottom:10px}
-.section-heading{font-family:"Tiro Devanagari Marathi",Georgia,serif;font-size:clamp(28px,4vw,42px);font-weight:400;line-height:1.2;text-wrap:balance;margin-bottom:16px}
+.section-heading{font-family:"Fraunces",Georgia,serif;font-size:clamp(28px,4vw,42px);font-weight:400;line-height:1.2;text-wrap:balance;margin-bottom:16px}
 .section-sub{font-size:16px;color:var(--muted);max-width:580px;line-height:1.65}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:8px;font-family:"Mukta",sans-serif;font-size:15px;font-weight:600;cursor:pointer;border:none;text-decoration:none;transition:opacity .15s,transform .1s}
 .btn:hover{opacity:.88;transform:translateY(-1px)}
@@ -91,7 +92,7 @@ nav{
 }
 .nav-inner{display:flex;align-items:center;justify-content:space-between;height:var(--nav-h)}
 .nav-brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.nav-name{font-family:"Tiro Devanagari Marathi",Georgia,serif;font-size:20px;color:var(--ink)}
+.nav-name{font-family:"Fraunces",Georgia,serif;font-size:20px;color:var(--ink)}
 .nav-links{display:flex;align-items:center;gap:28px}
 .nav-links a{font-size:14px;font-weight:600;color:var(--muted);text-decoration:none;transition:color .15s}
 .nav-links a:hover{color:var(--brand)}
@@ -123,7 +124,7 @@ nav{
 .hero-content{position:relative;z-index:1;max-width:640px}
 .hero-eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);margin-bottom:16px}
 .hero-headline{
-  font-family:"Tiro Devanagari Marathi",Georgia,serif;
+  font-family:"Fraunces",Georgia,serif;
   font-size:clamp(36px,6vw,68px);font-weight:400;line-height:1.1;
   color:#fff;margin-bottom:24px;text-wrap:balance;
 }
@@ -135,7 +136,7 @@ nav{
   margin-top:56px;padding-top:40px;border-top:1px solid rgba(253,246,240,.12);
 }
 .hero-stat .num{
-  font-family:"Tiro Devanagari Marathi",Georgia,serif;
+  font-family:"Fraunces",Georgia,serif;
   font-size:36px;font-weight:400;color:var(--brand);line-height:1;
 }
 .hero-stat .lbl{font-size:13px;color:rgba(253,246,240,.5);margin-top:4px}
@@ -181,7 +182,7 @@ nav{
   background:rgba(45,31,26,.6);
 }
 .impact-num{
-  font-family:"Tiro Devanagari Marathi",Georgia,serif;
+  font-family:"Fraunces",Georgia,serif;
   font-size:clamp(36px,5vw,52px);font-weight:400;color:var(--brand);line-height:1;
 }
 .impact-unit{font-size:24px;color:var(--gold-light)}
@@ -204,16 +205,16 @@ nav{
 .post-a .kolam-wm{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:.1}
 .post-a .inner{position:absolute;inset:0;padding:28px;display:flex;flex-direction:column;justify-content:space-between}
 .post-a .chip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.18);color:#fff;font-size:11px;font-weight:600;padding:5px 12px;border-radius:99px;align-self:flex-start}
-.post-a .big-num{font-family:"Tiro Devanagari Marathi",Georgia,serif;font-size:80px;line-height:.9;color:#fff}
+.post-a .big-num{font-family:"Fraunces",Georgia,serif;font-size:80px;line-height:.9;color:#fff}
 .post-a .stat-desc{font-size:16px;font-weight:600;color:rgba(255,255,255,.9);margin-top:6px}
 .post-a .foot{display:flex;align-items:center;justify-content:space-between}
-.post-a .wordmark{font-family:"Tiro Devanagari Marathi",Georgia,serif;font-size:14px;color:rgba(255,255,255,.75)}
+.post-a .wordmark{font-family:"Fraunces",Georgia,serif;font-size:14px;color:rgba(255,255,255,.75)}
 /* Post B */
 .post-b{background:var(--s100);height:320px;position:relative}
 .post-b .bar{position:absolute;top:0;left:0;right:0;height:6px;background:var(--accent)}
 .post-b .inner{position:absolute;inset:0;padding:28px;display:flex;flex-direction:column;justify-content:space-between}
-.post-b .qmark{font-family:"Tiro Devanagari Marathi",Georgia,serif;font-size:60px;line-height:1;color:var(--accent);opacity:.25;margin-bottom:-16px}
-.post-b .qtext{font-family:"Tiro Devanagari Marathi",Georgia,serif;font-size:18px;line-height:1.4;color:var(--ink)}
+.post-b .qmark{font-family:"Fraunces",Georgia,serif;font-size:60px;line-height:1;color:var(--accent);opacity:.25;margin-bottom:-16px}
+.post-b .qtext{font-family:"Fraunces",Georgia,serif;font-size:18px;line-height:1.4;color:var(--ink)}
 .post-b .qattr{font-size:12px;color:var(--muted);margin-top:10px}
 .post-b .foot{display:flex;align-items:center;justify-content:space-between}
 /* Post C */
@@ -221,10 +222,10 @@ nav{
 .post-c .bar{position:absolute;top:0;bottom:0;left:0;width:5px;background:var(--brand)}
 .post-c .inner{position:absolute;inset:0;padding:28px 28px 28px 36px;display:flex;flex-direction:column;justify-content:space-between}
 .post-c .eyebrow{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--brand)}
-.post-c .headline{font-family:"Tiro Devanagari Marathi",Georgia,serif;font-size:30px;line-height:1.15;color:var(--s100);margin-top:8px}
+.post-c .headline{font-family:"Fraunces",Georgia,serif;font-size:30px;line-height:1.15;color:var(--s100);margin-top:8px}
 .post-c .body{font-size:13px;color:rgba(253,246,240,.6);line-height:1.55;margin-top:10px;max-width:240px}
 .post-c .cta{display:inline-block;background:var(--brand);color:#fff;font-size:12px;font-weight:600;padding:9px 18px;border-radius:8px;margin-top:14px}
-.post-c .foot-mark{font-family:"Tiro Devanagari Marathi",Georgia,serif;font-size:13px;color:rgba(253,246,240,.35)}
+.post-c .foot-mark{font-family:"Fraunces",Georgia,serif;font-size:13px;color:rgba(253,246,240,.35)}
 /* Carousel nav */
 .carousel-nav{display:flex;gap:10px;margin-top:20px}
 .c-btn{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--border);background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:16px;transition:.15s}
@@ -237,7 +238,7 @@ nav{
 .vm-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
 @media(max-width:640px){.vm-grid{grid-template-columns:1fr}}
 .vm-card{background:#fff;border-radius:16px;padding:32px;border:1px solid var(--border)}
-.vm-card h3{font-family:"Tiro Devanagari Marathi",Georgia,serif;font-size:22px;font-weight:400;margin-bottom:12px}
+.vm-card h3{font-family:"Fraunces",Georgia,serif;font-size:22px;font-weight:400;margin-bottom:12px}
 .vm-card p{font-size:15px;color:var(--muted);line-height:1.65}
 .vm-card ul{list-style:none;margin-top:12px;display:flex;flex-direction:column;gap:8px}
 .vm-card ul li{font-size:14px;color:var(--muted);padding-left:20px;position:relative;line-height:1.5}
@@ -253,7 +254,7 @@ nav{
 .founder-avatar{
   width:52px;height:52px;border-radius:50%;flex-shrink:0;
   background:var(--brand-tint);display:flex;align-items:center;justify-content:center;
-  font-family:"Tiro Devanagari Marathi",Georgia,serif;font-size:22px;color:var(--brand);
+  font-family:"Fraunces",Georgia,serif;font-size:22px;color:var(--brand);
 }
 .founder-name{font-size:16px;font-weight:700;margin-bottom:2px}
 .founder-role{font-size:13px;color:var(--muted)}
@@ -271,7 +272,7 @@ nav{
 .contact-text .val{font-size:14px;color:rgba(253,246,240,.8);line-height:1.5}
 .contact-text a{color:var(--brand);text-decoration:none}
 .contact-form{background:rgba(253,246,240,.05);border-radius:16px;padding:28px;border:1px solid rgba(253,246,240,.1)}
-.contact-form h3{font-family:"Tiro Devanagari Marathi",Georgia,serif;font-size:20px;color:#fff;margin-bottom:20px;font-weight:400}
+.contact-form h3{font-family:"Fraunces",Georgia,serif;font-size:20px;color:#fff;margin-bottom:20px;font-weight:400}
 .form-group{margin-bottom:16px}
 .form-group label{display:block;font-size:12px;font-weight:600;color:rgba(253,246,240,.5);margin-bottom:6px;letter-spacing:.05em;text-transform:uppercase}
 .form-group input,.form-group textarea,.form-group select{
@@ -291,7 +292,7 @@ footer{background:#1A100D;padding:48px 0 24px}
 .footer-top{display:flex;gap:48px;flex-wrap:wrap;margin-bottom:40px}
 .footer-brand-col{flex:1;min-width:220px}
 .footer-brand-col .brand-row{display:flex;align-items:center;gap:10px;margin-bottom:12px}
-.footer-name{font-family:"Tiro Devanagari Marathi",Georgia,serif;font-size:20px;color:#fff}
+.footer-name{font-family:"Fraunces",Georgia,serif;font-size:20px;color:#fff}
 .footer-tagline{font-size:13px;color:rgba(255,255,255,.4);line-height:1.55;max-width:240px}
 .footer-social{display:flex;gap:10px;margin-top:16px}
 .social-btn{width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,.07);display:flex;align-items:center;justify-content:center;font-size:16px;color:rgba(255,255,255,.6);text-decoration:none;transition:.15s}
@@ -305,7 +306,7 @@ footer{background:#1A100D;padding:48px 0 24px}
 
 /* ── Donate banner ── */
 .donate-banner{background:var(--brand);padding:56px 0;text-align:center}
-.donate-banner h2{font-family:"Tiro Devanagari Marathi",Georgia,serif;font-size:clamp(24px,4vw,38px);color:#fff;font-weight:400;margin-bottom:10px}
+.donate-banner h2{font-family:"Fraunces",Georgia,serif;font-size:clamp(24px,4vw,38px);color:#fff;font-weight:400;margin-bottom:10px}
 .donate-banner p{font-size:16px;color:rgba(255,255,255,.75);margin-bottom:28px}
 .donate-banner .btn-white{background:#fff;color:var(--brand)}
 
@@ -321,6 +322,172 @@ footer{background:#1A100D;padding:48px 0 24px}
   .impact-grid{grid-template-columns:1fr}
   .founders{flex-direction:column}
 }
+
+/* ── Premium restyle, Jija post palette (10 Dec 2026) ── */
+:root{
+  --s100:#f5eedf; --s200:#efe4cf; --s300:#e6d6ba;
+  --ink:#2d1f1a; --muted:#5e4a3d; --faint:#8a7360;
+  --brand:#e8613c; --brand-deep:#c94d2b; --brand-tint:#f9dfd3;
+  --teal:#1f6b66; --teal-deep:#174f4b;
+  --accent:#c2547a; --accent-tint:#f3dde6;
+  --gold:#a8791a; --gold-light:#e9b23a; --gold-tint:#f6e7c4;
+  --border:transparent;
+  --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,sans-serif;
+  --nav-h:72px;
+}
+body{font-family:var(--sans);font-size:17px;line-height:1.6;background:var(--s100)}
+.container{max-width:1240px;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+.section{padding:140px 0}
+.section-label{display:none}
+.section-heading,.vm-card h3,.contact-form h3,.donate-banner h2,.nav-name,.footer-name{font-family:var(--serif);font-weight:600;letter-spacing:-.02em}
+.section-heading{font-size:clamp(34px,4.6vw,60px);line-height:1.04;margin-bottom:22px}
+.section-sub{font-size:19px;color:var(--ink);max-width:640px}
+.btn{font-family:var(--sans);border-radius:999px;padding:15px 28px;font-size:16px;transition:transform .2s ease,background-color .2s ease,color .2s ease}
+.btn:hover{opacity:1;transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn-primary:hover{background:var(--brand-deep)}
+.btn-ghost{color:var(--teal);border:0;background:var(--s200)}
+.btn-ghost:hover{background:var(--teal);color:#fff}
+.badge{font-size:13px;letter-spacing:0;padding:5px 14px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+
+/* nav: plain bar */
+nav{background:var(--s100);backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:0}
+.nav-name{font-size:23px}
+.nav-links a{font-size:15px;font-weight:500;color:var(--ink)}
+.nav-links a:hover{color:var(--brand)}
+.nav-links a.btn-primary{color:#fff}
+
+/* hero: text left, field photo right */
+.hero{background:var(--s100);min-height:auto;padding:calc(var(--nav-h) + 48px) 0 96px}
+.hero .container{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.hero-content{max-width:none}
+.hero-headline{font-family:var(--serif);font-weight:600;color:var(--ink);font-size:clamp(40px,5.4vw,78px);line-height:1.0;letter-spacing:-.035em;margin-bottom:32px}
+.hero-sub{color:var(--ink);font-size:19px;max-width:560px;margin-bottom:36px}
+.hero-stats{border-top:0;margin-top:56px;padding-top:0;display:grid;grid-template-columns:repeat(4,auto);gap:28px;justify-content:start}
+.hero-stat .num{font-family:var(--serif);font-weight:600;font-size:clamp(30px,3vw,44px);letter-spacing:-.02em;color:var(--teal)}
+.hero-stat:nth-child(2) .num{color:var(--brand)}
+.hero-stat:nth-child(3) .num{color:var(--accent)}
+.hero-stat:nth-child(4) .num{color:var(--gold)}
+.hero-stat .lbl{font-size:14px;color:var(--muted);margin-top:8px}
+.hero-photo{margin:0;position:relative}
+.hero-photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;animation:heroDrift 18s ease-in-out infinite alternate}
+.hero-photo{overflow:hidden;border-radius:28px}
+.hero-photo figcaption{position:absolute;left:16px;bottom:16px;background:var(--s100);color:var(--ink);font-size:14px;padding:8px 14px;border-radius:999px}
+@keyframes heroDrift{from{transform:scale(1)}to{transform:scale(1.06)}}
+
+/* strip */
+.strip{background:var(--teal);padding:18px 0}
+.strip-item{font-family:var(--serif);font-size:20px;font-weight:500;letter-spacing:0}
+.strip-dot{color:var(--gold-light)}
+
+/* programmes: photo cards */
+.prog-grid{grid-template-columns:repeat(6,1fr);gap:24px;margin-top:56px}
+.prog-card{grid-column:span 2;background:var(--s200);border:0;border-top:0;border-radius:24px;padding:0;overflow:hidden;transition:transform .25s ease,background-color .25s ease}
+.prog-card:nth-child(1),.prog-card:nth-child(2){grid-column:span 3}
+.prog-card:hover{box-shadow:none;transform:translateY(-4px);background:var(--s300)}
+.prog-photo{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;margin:0}
+.prog-field{background:var(--brand);display:flex;align-items:flex-end;padding:24px;color:#fff;font-family:var(--serif);font-size:30px;font-weight:600;line-height:1.05;letter-spacing:-.02em}
+.prog-card.muted .prog-field{background:var(--accent)}
+.prog-title{font-family:var(--serif);font-size:26px;font-weight:600;letter-spacing:-.015em;padding:24px 28px 0}
+.prog-meta{font-size:14px;color:var(--teal);font-weight:500;padding:6px 28px 0;margin:0}
+.prog-desc{font-size:16px;color:var(--ink);padding:12px 28px 0}
+.prog-card > div[style]{padding:0 28px 28px}
+.badge-brand{background:var(--brand-tint);color:#9a3a1e}
+.badge-accent{background:var(--accent-tint);color:#8e3355}
+.badge-gold{background:var(--gold-tint);color:#7a560f}
+.badge-neutral{background:var(--s300);color:var(--ink)}
+
+/* impact: teal field */
+.impact-section{background:var(--teal)}
+.impact-section .section-heading{color:#fdf8ee}
+.impact-section .section-sub{color:#e6efe9}
+.impact-grid{gap:0;background:none;border-radius:0;margin-top:64px;grid-template-columns:repeat(4,1fr)}
+.impact-cell{background:none;text-align:left;padding:28px 28px 36px 0}
+.impact-num{font-family:var(--serif);font-weight:600;color:#fdf8ee;font-size:clamp(40px,4.4vw,64px);letter-spacing:-.03em}
+.impact-unit{color:var(--gold-light);font-size:.7em}
+.impact-lbl{font-size:15px;color:#e6efe9}
+
+/* field mosaic */
+.field-mosaic{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:260px 260px;gap:16px;margin-top:56px}
+.field-mosaic figure{margin:0;position:relative;overflow:hidden;border-radius:20px}
+.field-mosaic .fm-big{grid-row:span 2}
+.field-mosaic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.field-mosaic figure:hover img{transform:scale(1.05)}
+.field-mosaic figcaption{position:absolute;left:12px;bottom:12px;background:var(--s100);font-size:14px;padding:6px 12px;border-radius:999px}
+.carousel-wrap{margin-top:56px}
+.carousel-card{box-shadow:none}
+.c-btn{border:0;background:var(--s200)}
+.c-dot{background:var(--s300)}
+
+/* about */
+#about{background:var(--s200)!important}
+.founder-card,.vm-card{background:var(--s100);border:0;border-radius:24px}
+.founder-name{font-family:var(--serif);font-size:22px;font-weight:600}
+.founder-role{font-size:15px;color:var(--teal)}
+.founder-card p{font-size:16px!important;color:var(--ink)!important}
+.vm-card h3{font-size:28px}
+.vm-card p,.vm-card ul li{font-size:16px;color:var(--ink)}
+
+/* donate + contact + footer */
+.donate-banner{background:var(--brand);padding:120px 0}
+.donate-banner h2{font-size:clamp(34px,4.6vw,60px);color:#fff}
+.donate-banner p{font-size:19px;color:#fff}
+.contact-section{background:var(--ink)}
+.contact-form{border:0;background:rgba(253,248,238,.06);border-radius:24px}
+.form-group label{text-transform:none;letter-spacing:0;font-size:14px;color:#e9dfcd}
+.contact-text .label{text-transform:none;letter-spacing:0;font-size:14px;color:#cdbfa8}
+.contact-text .val{font-size:16px;color:#fdf8ee}
+.form-group input,.form-group textarea,.form-group select{font-family:var(--sans);font-size:16px}
+.form-submit{font-family:var(--sans);border-radius:999px}
+footer{background:#1e1411}
+.footer-col h4{text-transform:none;letter-spacing:0;font-size:14px;color:#cdbfa8}
+.footer-col a,.footer-tagline{font-size:15px;color:#e9dfcd}
+.footer-bottom{border-top:0}
+.footer-bottom p{font-size:13px;color:#b9a891}
+
+/* entrances */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero-photo img{animation:none}.strip-inner{animation:none}}
+
+@media(max-width:960px){
+  .hero .container{grid-template-columns:1fr}
+  .hero-photo img{aspect-ratio:4/3}
+  .prog-card,.prog-card:nth-child(1),.prog-card:nth-child(2){grid-column:span 3}
+  .impact-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:640px){
+  .section{padding:88px 0}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .prog-grid{grid-template-columns:1fr}
+  .prog-card,.prog-card:nth-child(1),.prog-card:nth-child(2){grid-column:auto}
+  .field-mosaic{grid-template-columns:1fr 1fr;grid-template-rows:220px 160px 160px}
+  .field-mosaic .fm-big{grid-column:span 2;grid-row:auto}
+}
+
+/* round 2 */
+.btn-primary,.form-submit,.nav-links a.btn-primary{background:var(--brand-deep)}
+.btn-primary:hover,.form-submit:hover{background:#a83f22}
+.hero{padding:calc(var(--nav-h) + 32px) 0 88px}
+@media(min-width:961px){.hero .container{grid-template-columns:1.15fr 1fr}}
+.hero-headline{font-size:clamp(36px,5vw,72px)}
+.hero-photo img{aspect-ratio:1/1}
+.hero-stats{margin-top:44px}
+.hero-stat:nth-child(2) .num{color:var(--brand-deep)}
+.prog-card .badge{display:none}
+.prog-card > div[style]{padding:0 0 28px}
+.post-c .eyebrow{text-transform:none;letter-spacing:0;font-size:14px}
+.post-c .headline{font-size:24px}
+.post-a .chip,.post-b .qattr,.post-c .body,.post-c .cta,.post-c .foot-mark,.post-a .wordmark{font-size:13px}
+.social-btn{font-size:13px;font-weight:600;width:auto;padding:0 12px}
+.contact-item{gap:0}
+.post-c .cta{background:var(--brand-deep)}
+@media(max-width:640px){.hero-headline{font-size:38px}}
+.fm-big img{object-position:center 75%}
+.hero-photo img{max-height:calc(100svh - 150px);min-height:420px}
+@media(max-width:960px){.hero-photo img{aspect-ratio:4/3;min-height:0}}
+.donate-banner .btn-white{color:var(--brand-deep)}
 </style>
 </head>
 <body>
@@ -358,21 +525,13 @@ footer{background:#1A100D;padding:48px 0 24px}
 
 <!-- ── Hero ── -->
 <section class="hero" id="home">
-  <div class="hero-bg"></div>
-  <svg class="hero-kolam" width="560" height="560" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <circle cx="12" cy="12" r="1.8" fill="white"/><circle cx="24" cy="12" r="1.8" fill="white"/><circle cx="36" cy="12" r="1.8" fill="white"/>
-    <circle cx="12" cy="24" r="1.8" fill="white"/><circle cx="24" cy="24" r="1.8" fill="white"/><circle cx="36" cy="24" r="1.8" fill="white"/>
-    <circle cx="12" cy="36" r="1.8" fill="white"/><circle cx="24" cy="36" r="1.8" fill="white"/><circle cx="36" cy="36" r="1.8" fill="white"/>
-    <path d="M12 12 Q4 12 4 24 Q4 36 12 36 Q12 44 24 44 Q36 44 36 36 Q44 36 44 24 Q44 12 36 12 Q36 4 24 4 Q12 4 12 12Z" fill="none" stroke="white" stroke-width="1.5"/>
-  </svg>
   <div class="container">
     <div class="hero-content">
-      <div class="hero-eyebrow">Muktangan Foundation · Serving Rural India Since 2019</div>
-      <h1 class="hero-headline">Better Tomorrow —<br><em>starting with</em><br>mother and child.</h1>
-      <p class="hero-sub">Ultrasound screening, thalassaemia prevention, and safe motherhood education for rural communities across Maharashtra and beyond.</p>
+            <h1 class="hero-headline">Better tomorrow for mother and child.</h1>
+      <p class="hero-sub">Muktangan Foundation is a doctor-founded NGO serving rural India since 2019: ultrasound screening, thalassaemia prevention and safe motherhood education across Maharashtra, and newborn care taught by paediatricians from 11 countries.</p>
       <div class="hero-actions">
         <a href="#programmes" class="btn btn-primary">Our Programmes</a>
-        <a href="donate.html" class="btn btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.3)">Support Us</a>
+        <a href="donate.html" class="btn btn-ghost">Support Us</a>
       </div>
       <div class="hero-stats">
         <div class="hero-stat">
@@ -384,8 +543,8 @@ footer{background:#1A100D;padding:48px 0 24px}
           <div class="lbl">Families educated</div>
         </div>
         <div class="hero-stat">
-          <div class="num">100</div>
-          <div class="lbl">Countries via Jija</div>
+          <div class="num">11</div>
+          <div class="lbl">Countries on Jija faculty</div>
         </div>
         <div class="hero-stat">
           <div class="num">750+</div>
@@ -393,6 +552,10 @@ footer{background:#1A100D;padding:48px 0 24px}
         </div>
       </div>
     </div>
+    <figure class="hero-photo">
+      <img src="img/field/aanandi-courtyard.jpg" alt="Mothers at an Aanandi Aai Aanandi Bal safe motherhood session in a village school courtyard, Maharashtra" width="1400" height="1078">
+      <figcaption>Safe motherhood session, rural Maharashtra</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -419,39 +582,39 @@ footer{background:#1A100D;padding:48px 0 24px}
 <section class="section" id="programmes">
   <div class="container">
     <div class="section-label">What we do</div>
-    <h2 class="section-heading">Five programmes,<br>one mission.</h2>
-    <p class="section-sub">From rural Maharashtra to 100 countries — each programme addresses a gap where communities need us most.</p>
+    <h2 class="section-heading">Five programmes, one mission.</h2>
+    <p class="section-sub">From rural Maharashtra to families in 11 countries — each programme addresses a gap where communities need us most.</p>
     <div class="prog-grid">
       <div class="prog-card">
-        <div class="prog-icon brand-bg">🤱</div>
+        <img class="prog-photo" src="img/field/aanandi-survey.jpg" alt="Health worker surveying mothers in a village" loading="lazy">
         <div class="prog-title">Aanandi Aai Aanandi Bal</div>
         <div class="prog-meta">Maternal &amp; child health · Maharashtra</div>
         <p class="prog-desc">Free ultrasound screening, prenatal education, and safe motherhood camps for rural mothers. 35,000+ screenings and counting.</p>
         <div style="margin-top:14px"><span class="badge badge-brand">Maternal health</span></div>
       </div>
       <div class="prog-card gold">
-        <div class="prog-icon gold-bg">🧬</div>
+        <img class="prog-photo" src="img/field/thal-testing.jpg" alt="Thalassaemia HPLC testing camp" loading="lazy">
         <div class="prog-title">Thalassaemia Mukt Bharat</div>
         <div class="prog-meta">Disease prevention · HPLC camps</div>
         <p class="prog-desc">Community HPLC testing camps and education to screen for thalassaemia carriers and prevent the disease in future generations. 2 lakh+ families reached.</p>
         <div style="margin-top:14px"><span class="badge badge-gold">Prevention</span></div>
       </div>
       <a href="project-jija.html" class="prog-card accent">
-        <div class="prog-icon accent-bg">🌍</div>
+        <img class="prog-photo" src="img/field/jija-faculty.jpg" alt="Six Jija Faculty Educators from the UK, Iraq, Nepal, Ethiopia, Uganda and Bangladesh" loading="lazy">
         <div class="prog-title">Project Jija</div>
-        <div class="prog-meta">Newborn wellbeing · Global · 100 countries</div>
-        <p class="prog-desc">Paediatricians in 100 countries educate communities on newborn wellbeing using a structured curriculum in local languages. A global movement born in Pune.</p>
+        <div class="prog-meta">Newborn wellbeing · Global · 11 countries and growing</div>
+        <p class="prog-desc">Paediatricians from 11 countries teach families about newborn wellbeing in free live sessions, in their own languages. A global movement born in Pune, now inviting paediatricians in 100 countries.</p>
         <div style="margin-top:14px"><span class="badge badge-accent">Global</span></div>
       </a>
       <a href="project-ahilya.html" class="prog-card muted">
-        <div class="prog-icon neutral-bg">👧</div>
+        <div class="prog-photo prog-field"><span>10,000 girls<br>by January 2027</span></div>
         <div class="prog-title">Project Ahilya</div>
         <div class="prog-meta">Adolescent girls · Maharashtra</div>
         <p class="prog-desc">Adolescent wellbeing for girls — life skills, health literacy, and peer support. Target: 10,000 girls by January 2027.</p>
         <div style="margin-top:14px"><span class="badge badge-neutral">Adolescent</span></div>
       </a>
       <div class="prog-card">
-        <div class="prog-icon brand-bg">🎗️</div>
+        <img class="prog-photo" src="img/field/cancer-camp.jpg" alt="Women at a Muktangan cancer awareness camp" loading="lazy">
         <div class="prog-title">Cancer Awareness</div>
         <div class="prog-meta">Early detection · Underserved communities</div>
         <p class="prog-desc">Cancer screening camps and awareness workshops for early detection, especially in underserved communities. 3,000+ patients screened across 20+ camps.</p>
@@ -489,8 +652,8 @@ footer{background:#1A100D;padding:48px 0 24px}
         <div class="impact-lbl">Villages covered across Maharashtra</div>
       </div>
       <div class="impact-cell">
-        <div class="impact-num">100</div>
-        <div class="impact-lbl">Countries engaged through Project Jija</div>
+        <div class="impact-num">11</div>
+        <div class="impact-lbl">Countries with Jija Faculty Educators (goal: 100)</div>
       </div>
       <div class="impact-cell">
         <div class="impact-num">3,000<span class="impact-unit">+</span></div>
@@ -510,6 +673,13 @@ footer{background:#1A100D;padding:48px 0 24px}
     <div class="section-label">Follow our work</div>
     <h2 class="section-heading">From the field.</h2>
     <p class="section-sub">Real stories from our community health workers, beneficiaries, and doctors on the ground.</p>
+    <div class="field-mosaic">
+      <figure class="fm-big"><img src="img/field/women-circle.jpg" alt="Women's health circle in a village lane" loading="lazy"><figcaption>Village health circle</figcaption></figure>
+      <figure><img src="img/field/mobile-unit.jpg" alt="Muktangan mobile health unit" loading="lazy"><figcaption>Mobile health unit</figcaption></figure>
+      <figure><img src="img/field/tent-crowd.jpg" alt="Families waiting at a screening camp tent" loading="lazy"><figcaption>Screening camp</figcaption></figure>
+      <figure><img src="img/field/health-workers.jpg" alt="Community health workers in front of a primary health centre" loading="lazy"><figcaption>Health workers</figcaption></figure>
+      <figure><img src="img/field/village-meeting.jpg" alt="Survey conversation with mothers outside a village home" loading="lazy"><figcaption>Home survey</figcaption></figure>
+    </div>
     <div class="carousel-wrap" id="carousel">
       <div class="carousel-track" id="carouselTrack">
 
@@ -525,7 +695,7 @@ footer{background:#1A100D;padding:48px 0 24px}
               </svg>
             </div>
             <div class="inner">
-              <span class="chip">📊 2025 Impact</span>
+              <span class="chip">2025 Impact</span>
               <div>
                 <div class="big-num">35,000</div>
                 <div class="stat-desc">+ rural ultrasound<br>screenings</div>
@@ -572,7 +742,7 @@ footer{background:#1A100D;padding:48px 0 24px}
             <div class="inner">
               <div>
                 <div class="eyebrow">Project Jija</div>
-                <div class="headline">Paediatricians in<br>100 countries</div>
+                <div class="headline">Paediatricians from<br>11 countries</div>
                 <div class="body">Educating communities on newborn wellbeing in local languages. Join the global movement.</div>
                 <a href="project-jija.html" class="cta" style="text-decoration:none">Learn more</a>
               </div>
@@ -593,7 +763,7 @@ footer{background:#1A100D;padding:48px 0 24px}
               </svg>
             </div>
             <div class="inner">
-              <span class="chip">🧬 Thalassaemia Mukt Bharat</span>
+              <span class="chip">Thalassaemia Mukt Bharat</span>
               <div>
                 <div class="big-num">2 lakh</div>
                 <div class="stat-desc">+ families educated on<br>thalassaemia prevention</div>
@@ -615,7 +785,7 @@ footer{background:#1A100D;padding:48px 0 24px}
                 <div class="eyebrow" style="color:var(--accent)">Project Ahilya</div>
                 <div class="headline">10,000 girls<br>by Jan 2027</div>
                 <div class="body">Adolescent wellbeing — life skills, health literacy, and peer support for girls across Maharashtra.</div>
-                <a href="project-ahilya.html" class="cta" style="background:var(--accent);text-decoration:none">Know more</a>
+                <a href="project-ahilya.html" class="cta" style="background:#a8406a;text-decoration:none">Know more</a>
               </div>
               <div class="foot-mark">Muktangan · Maharashtra</div>
             </div>
@@ -639,7 +809,7 @@ footer{background:#1A100D;padding:48px 0 24px}
 <section class="section" id="about" style="background:var(--s200)">
   <div class="container">
     <div class="section-label">About us</div>
-    <h2 class="section-heading">A community-led,<br>doctor-founded NGO.</h2>
+    <h2 class="section-heading">A community-led, doctor-founded NGO.</h2>
     <p class="section-sub">Founded in 2019 by practising paediatricians, Muktangan is a fully non-profit organisation that builds programmes with communities — not for them.</p>
 
     <div class="founders">
@@ -683,7 +853,7 @@ footer{background:#1A100D;padding:48px 0 24px}
   <div class="container">
     <h2>Every rupee reaches a family.</h2>
     <p>Support our work in rural Maharashtra and beyond.</p>
-    <a href="donate.html" class="btn btn-white donate-banner">Donate or Partner with Us →</a>
+    <a href="donate.html" class="btn btn-white">Donate or Partner with Us →</a>
   </div>
 </div>
 
@@ -695,28 +865,24 @@ footer{background:#1A100D;padding:48px 0 24px}
     <div class="contact-grid">
       <div class="contact-info">
         <div class="contact-item">
-          <div class="contact-icon">📍</div>
           <div class="contact-text">
             <div class="label">Address</div>
             <div class="val">Ruby Park Bldg E, Flat 601<br>Park Street Ph-I, Wakad<br>Pune 411057, Maharashtra</div>
           </div>
         </div>
         <div class="contact-item">
-          <div class="contact-icon">📞</div>
           <div class="contact-text">
             <div class="label">Phone / WhatsApp</div>
             <div class="val">+91 83808 76308</div>
           </div>
         </div>
         <div class="contact-item">
-          <div class="contact-icon">✉️</div>
           <div class="contact-text">
             <div class="label">Email</div>
             <div class="val"><a href="mailto:muktanganhealthcare@gmail.com">muktanganhealthcare@gmail.com</a></div>
           </div>
         </div>
         <div class="contact-item">
-          <div class="contact-icon">🌐</div>
           <div class="contact-text">
             <div class="label">Website</div>
             <div class="val"><a href="https://www.muktanganfoundation.com" target="_blank">muktanganfoundation.com</a></div>
@@ -775,9 +941,9 @@ footer{background:#1A100D;padding:48px 0 24px}
         <p class="footer-tagline">Better Tomorrow — starting with mother and child. Serving rural India since 2019.</p>
         <div class="footer-social">
           <a href="https://facebook.com/profile.php?id=61577395140735" target="_blank" class="social-btn" title="Facebook">f</a>
-          <a href="https://instagram.com/muktangan_sanstha" target="_blank" class="social-btn" title="Instagram">📷</a>
+          <a href="https://instagram.com/muktangan_sanstha" target="_blank" class="social-btn" title="Instagram" aria-label="Instagram">IG</a>
           <a href="https://youtube.com/@Muktangan-o4m" target="_blank" class="social-btn" title="YouTube">▶</a>
-          <a href="https://wa.me/918380876308" target="_blank" class="social-btn" title="WhatsApp">💬</a>
+          <a href="https://wa.me/918380876308" target="_blank" class="social-btn" title="WhatsApp" aria-label="WhatsApp">WA</a>
         </div>
       </div>
       <div class="footer-col">
@@ -865,5 +1031,16 @@ document.getElementById('contactForm').addEventListener('submit',function(e){
 });
 </script>
 
+<script>
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+  var sel='.section-heading,.section-sub,.prog-card,.field-mosaic figure,.impact-cell,.founder-card,.vm-card,.donate-banner h2';
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll(sel).forEach(function(el){
+    var sib=[].indexOf.call(el.parentNode.children,el);
+    el.classList.add('rv'); el.style.transitionDelay=Math.min(sib,5)*80+'ms'; io.observe(el);
+  });
+})();
+</script>
 </body>
 </html>

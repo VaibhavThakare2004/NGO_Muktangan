@@ -15,15 +15,16 @@
 
     :root {
       /* Jija brand palette */
-      --jija-bg:      #2d1f1a;
-      --jija-surface: #3a2820;
-      --jija-card:    #432e25;
-      --jija-cream:   #fdf6f0;
-      --jija-muted:   #c4a898;
-      --jija-gold:    #e8c252;
+      --jija-bg:      #f5eedf;
+      --jija-surface: #efe4cf;
+      --jija-card:    #fffbf3;
+      --jija-cream:   #2d1f1a;
+      --jija-muted:   #6b5546;
+      --jija-gold:    #1f6b66;
       --jija-saffron: #e8613c;
       --jija-rose:    #c2547a;
-      --jija-border:  rgba(232,194,82,0.18);
+      --jija-border:  rgba(31,107,102,0.16);
+      --jija-shadow:  0 1px 2px rgba(45,31,26,0.05), 0 12px 32px -12px rgba(45,31,26,0.18);
 
       /* Muktangan brand tokens */
       --brand-brown:#2d1f1a; --brand-cream:#fdf6f0; --brand-saffron:#e8613c; --brand-rose:#c2547a; --brand-gold:#c8860a; --brand-tan:#f5ece2;
@@ -437,7 +438,7 @@
 
     /* ── CTA banner ──────────────────────────────────────── */
     .cta-banner {
-      background: linear-gradient(135deg, #3a1e14 0%, #2d1f1a 50%, #1e1628 100%);
+      background: linear-gradient(135deg, #1f6b66 0%, #174f4b 100%);
       border-top: 1px solid var(--jija-border);
       border-bottom: 1px solid var(--jija-border);
       padding: 80px 24px;
@@ -541,6 +542,36 @@
       .section { padding: 48px 16px; }
       .stats-band { padding: 40px 16px; }
     }
+
+    /* Live sessions */
+    .lecture-date { font-size: 15px; font-weight: 600; color: var(--jija-gold); margin-bottom: 4px; }
+    .lecture-meta { font-size: 13px; color: var(--jija-muted); margin-bottom: 12px; }
+    .lecture-sub { margin-top: 56px; font-size: 13px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--jija-gold); }
+    .lecture-note { margin-top: 32px; font-size: 14px; color: var(--jija-muted); }
+    .lecture-photo { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin: 0 auto 16px; border: 3px solid var(--jija-gold); display: block; }
+    .lecture-ini { display: flex; align-items: center; justify-content: center; background: var(--jija-surface); color: var(--jija-gold); font-family: "Fraunces", serif; font-size: 40px; font-weight: 700; }
+    .lecture-card a { color: var(--jija-gold); }
+
+    /* Premium light theme (matches Jija posts) */
+    .cta-banner h2 { color: #fdf6f0; }
+    .cta-banner p { color: rgba(253,246,240,0.82); }
+    .cta-banner .btn-outline { color: #fdf6f0; border-color: rgba(253,246,240,0.7); }
+    .founder-card, .pillar-card, .lecture-card { box-shadow: var(--jija-shadow); border-radius: 20px; }
+    .lecture-card { transition: transform .25s ease, box-shadow .25s ease; }
+    .lecture-card:hover { transform: translateY(-3px); box-shadow: 0 2px 4px rgba(45,31,26,0.06), 0 22px 44px -16px rgba(45,31,26,0.26); }
+    .lecture-grid { margin-top: 24px; }
+    .lecture-photo { border-color: #e9b23a !important; box-shadow: 0 0 0 6px rgba(233,178,58,0.15); }
+    .lecture-date { color: var(--jija-saffron) !important; }
+    .lecture-join { display: inline-block; margin-top: 14px; background: var(--jija-saffron); color: #fff !important; text-decoration: none; font-weight: 600; font-size: 14px; padding: 10px 22px; border-radius: 999px; }
+    .lecture-join:hover { background: #d4522e; }
+    .lecture-links { margin-top: 12px; font-size: 14px; line-height: 1.9; }
+    .section-body a, .lecture-note a, .lecture-links a { color: var(--jija-gold); }
+    .reach-chip { background: var(--jija-card); }
+    .next-session { padding-top: 24px; }
+    .next-session .section-label { text-align: center; }
+    .next-wrap { display: flex; justify-content: center; margin-top: 20px; }
+    .next-card { max-width: 520px; width: 100%; border: 2px solid var(--jija-saffron) !important; }
+    .next-card .lecture-photo { width: 150px; height: 150px; }
     .skip-link{position:absolute;top:-60px;left:16px;background:var(--brand-saffron);color:#fff;padding:10px 18px;border-radius:0 0 8px 8px;font-weight:600;z-index:10000;transition:top .2s;text-decoration:none;}
     .skip-link:focus{top:0;}
     *:focus-visible{outline:3px solid var(--brand-saffron);outline-offset:3px;border-radius:4px;}
@@ -638,6 +669,43 @@
   </div>
 </div>
 
+<!-- ── Global reach ───────────────────────────────────────── -->
+<section class="section">
+  <div class="section-inner">
+    <div class="section-label">Global ambition</div>
+    <h2 class="section-heading">100 countries. One mission.</h2>
+    <p class="section-body">
+      Project Jija is designed from the ground up to cross borders. The curriculum is modular, translatable, and adaptable — so a paediatrician in Kenya, Brazil, or Vietnam can deliver the same evidence-based content in their own language and context.
+    </p>
+    <p class="section-body" style="margin-top:16px">
+      <strong>13 Faculty Educators · 11 countries · 4 sessions held · 9 scheduled.</strong> Countries reached so far:
+    </p>
+    <div class="reach-row">
+      <span class="reach-chip">🇬🇧 United Kingdom</span>
+      <span class="reach-chip">🇮🇳 India</span>
+      <span class="reach-chip">🇮🇶 Iraq</span>
+      <span class="reach-chip">🇳🇵 Nepal</span>
+      <span class="reach-chip">🇪🇹 Ethiopia</span>
+      <span class="reach-chip">🇺🇬 Uganda</span>
+      <span class="reach-chip">🇮🇷 Iran</span>
+      <span class="reach-chip">🇱🇰 Sri Lanka</span>
+      <span class="reach-chip">🇳🇬 Nigeria</span>
+      <span class="reach-chip">🇪🇨 Ecuador</span>
+      <span class="reach-chip">🇧🇩 Bangladesh</span>
+      <span class="reach-chip">+ 89 more countries to go</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── Next session spotlight ─────────────────────────────── -->
+<section class="section next-session" id="next-session" hidden>
+  <div class="section-inner">
+    <div class="section-label">Next live session</div>
+    <div class="next-wrap"></div>
+    <p class="lecture-note" style="text-align:center"><a href="#sessions">See all sessions, past and upcoming</a></p>
+  </div>
+</section>
+
 <!-- ── About ─────────────────────────────────────────────── -->
 <section class="section" id="about">
   <div class="section-inner">
@@ -695,21 +763,146 @@
   </div>
 </section>
 
-<!-- ── Global reach ───────────────────────────────────────── -->
-<section class="section">
+<!-- ── Live sessions ──────────────────────────────────────── -->
+<section class="section" id="sessions">
   <div class="section-inner">
-    <div class="section-label">Global ambition</div>
-    <h2 class="section-heading">100 countries. One mission.</h2>
+    <div class="section-label">Live sessions</div>
+    <h2 class="section-heading">Paediatricians teaching families, in their own language.</h2>
     <p class="section-body">
-      Project Jija is designed from the ground up to cross borders. The curriculum is modular, translatable, and adaptable — so a paediatrician in Kenya, Brazil, or Vietnam can deliver the same evidence-based content in their own language and context.
+      Each Jija session is a free, one-hour live online lecture by a paediatrician from the community it serves. Parents and grandparents can ask their own questions. Join on Zoom at the time shown; updates are posted on the Jija pages on
+      <a href="https://www.facebook.com/jija.muktangan">Facebook</a> and
+      <a href="https://www.instagram.com/jija.muktangan">Instagram</a>.
     </p>
-    <div class="reach-row">
-      <span class="reach-chip">🇮🇳 India — Founding nation</span>
-      <span class="reach-chip">🌍 Africa — Expansion in progress</span>
-      <span class="reach-chip">🌎 Latin America — Planning</span>
-      <span class="reach-chip">🌏 Southeast Asia — Planning</span>
-      <span class="reach-chip">+ 96 more countries targeted</span>
+
+    <h3 class="lecture-sub" style="margin-top:40px">Sessions held</h3>
+    <div class="founders-grid lecture-grid">
+      <div class="founder-card lecture-card">
+        <img class="lecture-photo" src="img/faculty/mathur.jpg" alt="Dr Ramnik Mathur" width="120" height="120" loading="lazy">
+        <div class="lecture-date">Thu 19 November 2026</div>
+        <div class="lecture-meta">1:00 PM UK time · 6:30 PM India time</div>
+        <h3>Dr Ramnik Mathur</h3>
+        <p class="founder-role">United Kingdom · Hindi and English</p>
+        <p>Topic: care of babies under one year. The first Jija session.</p>
+        <p class="lecture-links"><a href="https://www.facebook.com/reel/1080888618337431/" target="_blank" rel="noopener">Watch the full session</a><br><a href="https://www.facebook.com/reel/2130831007557750/" target="_blank" rel="noopener">Why I chose paediatrics (video)</a><br><a href="https://www.instagram.com/p/Df6Wh8riH7f/" target="_blank" rel="noopener">Session post (Instagram)</a><br>Short clips: <a href="https://www.facebook.com/reel/2626909274444555/" target="_blank" rel="noopener">Cow's milk</a> · <a href="https://www.facebook.com/reel/1164148369427511/" target="_blank" rel="noopener">Sleepless nights</a> · <a href="https://www.facebook.com/reel/2066092267422983/" target="_blank" rel="noopener">Screens</a> · <a href="https://www.facebook.com/reel/2769327480169729/" target="_blank" rel="noopener">Why paediatrics</a></p>
+      </div>
+      <div class="founder-card lecture-card">
+        <img class="lecture-photo" src="img/faculty/shah.jpg" alt="Dr Vinit Shah" width="120" height="120" loading="lazy">
+        <div class="lecture-date">Wed 25 November 2026</div>
+        <div class="lecture-meta">12:00 noon India time · 6:30 AM UK time</div>
+        <h3>Dr Vinit Shah</h3>
+        <p class="founder-role">United Kingdom · Hindi</p>
+        <p>Consultant Paediatrician and Neonatologist. Topic: newborn and baby care in the first year.</p>
+        <p class="lecture-links"><a href="https://www.facebook.com/reel/1835982594208782/" target="_blank" rel="noopener">Watch the full session</a><br><a href="https://www.facebook.com/reel/1138356452138229/" target="_blank" rel="noopener">Why I chose paediatrics (video)</a><br><a href="https://www.instagram.com/jija.muktangan/p/DgJoroLiEwn/" target="_blank" rel="noopener">Session post (Instagram)</a><br>Short clips: <a href="https://www.facebook.com/reel/2634478387074214/" target="_blank" rel="noopener">The umbilical cord</a> · <a href="https://www.facebook.com/reel/3795730647267744/" target="_blank" rel="noopener">Night feeding</a></p>
+      </div>
+      <div class="founder-card lecture-card">
+        <img class="lecture-photo" src="img/faculty/bashar.jpg" alt="Dr Bashar Ibrahim" width="120" height="120" loading="lazy">
+        <div class="lecture-date">Tue 1 December 2026</div>
+        <div class="lecture-meta">9:00 PM Iraq time · 11:30 PM India time</div>
+        <h3>Dr Bashar Ibrahim</h3>
+        <p class="founder-role">Iraq (Kurdistan) · Kurdish (Badini)</p>
+        <p>Paediatrician and Assistant Professor of Paediatrics, University of Zakho. Topic: feeding times and routine in the first year.</p>
+        <p class="lecture-links"><a href="https://www.facebook.com/reel/1143876548440488/" target="_blank" rel="noopener">Watch the full session</a><br><a href="https://www.facebook.com/reel/1466707022219515/" target="_blank" rel="noopener">Why I chose paediatrics (video)</a><br><a href="https://www.facebook.com/reel/2405063330264828/" target="_blank" rel="noopener">Why I said yes to Jija (video)</a></p>
+      </div>
+      <div class="founder-card lecture-card">
+        <img class="lecture-photo" src="img/faculty/subedi.jpg" alt="Prof Dr Kalpana Upadhyay Subedi" width="120" height="120" loading="lazy">
+        <div class="lecture-date">Mon 7 December 2026</div>
+        <div class="lecture-meta">7:00 PM Nepal time · 6:45 PM India time</div>
+        <h3>Prof Dr Kalpana Upadhyay Subedi</h3>
+        <p class="founder-role">Nepal · Nepali</p>
+        <p>Neonatologist, Paropakar Maternity and Women’s Hospital, Kathmandu. Topic: breastfeeding your baby in the first year.</p>
+        <p class="lecture-links"><a href="https://www.facebook.com/reel/2601754946917450/" target="_blank" rel="noopener">Why I chose paediatrics (video)</a></p>
+      </div>
     </div>
+
+
+    <h3 class="lecture-sub">Coming up</h3>
+    <div class="founders-grid lecture-grid">
+      <div class="founder-card lecture-card" data-start="2026-12-10T13:00:00+03:00">
+        <img class="lecture-photo" src="img/faculty/gesesse.jpg" alt="Dr Alamirew Alebachew Gesesse" width="120" height="120" loading="lazy">
+        <div class="lecture-date">Thu 10 December 2026</div>
+        <div class="lecture-meta">1:00 PM East Africa time · 3:30 PM India time</div>
+        <h3>Dr Alamirew Alebachew Gesesse</h3>
+        <p class="founder-role">Ethiopia · Amharic</p>
+        <p>Paediatrician. Topic: giving every newborn a healthy start, essential knowledge for parents and grandparents.</p>
+        <a class="lecture-join" href="https://us06web.zoom.us/j/85971144644?pwd=Hs9Emyxxsm6AulmQksxkytaZVJ5QNN.1" target="_blank" rel="noopener">Join on Zoom</a>
+      </div>
+      <div class="founder-card lecture-card" data-start="2026-12-10T15:00:00+03:00">
+        <img class="lecture-photo" src="img/faculty/kidega.jpg" alt="Dr Robert Kidega" width="120" height="120" loading="lazy">
+        <div class="lecture-date">Thu 10 December 2026</div>
+        <div class="lecture-meta">3:00 PM East Africa time · 5:30 PM India time</div>
+        <h3>Dr Robert Kidega</h3>
+        <p class="founder-role">Uganda · English</p>
+        <p>Paediatrician (MBChB, MMed Paediatrics). Topic: caring for your baby in the first year.</p>
+        <a class="lecture-join" href="https://us06web.zoom.us/j/85971144644?pwd=Hs9Emyxxsm6AulmQksxkytaZVJ5QNN.1" target="_blank" rel="noopener">Join on Zoom</a>
+        <p class="lecture-links"><a href="https://www.facebook.com/reel/1410598070899894/" target="_blank" rel="noopener">Why I chose paediatrics (video)</a></p>
+      </div>
+      <div class="founder-card lecture-card" data-start="2026-12-17T10:00:00+03:30">
+        <img class="lecture-photo" src="img/faculty/sadeghimoghadam.jpg" alt="Dr Parvaneh Sadeghimoghadam" width="120" height="120" loading="lazy">
+        <div class="lecture-date">Thu 17 December 2026</div>
+        <div class="lecture-meta">10:00 AM Iran time · 11:30 AM India time</div>
+        <h3>Dr Parvaneh Sadeghimoghadam</h3>
+        <p class="founder-role">Iran · Persian</p>
+        <p>Neonatologist. Topic: preventing severe newborn jaundice and its complications. Hosted on Skyroom; the joining link will be posted on the Jija Facebook page.</p>
+      </div>
+      <div class="founder-card lecture-card" data-start="2026-12-18T12:00:00+05:30">
+        <div class="lecture-photo lecture-ini" aria-hidden="true">CD</div>
+        <div class="lecture-date">Fri 18 December 2026</div>
+        <div class="lecture-meta">Time to be announced</div>
+        <h3>Dr Chryshanth Dalpatadu</h3>
+        <p class="founder-role">Sri Lanka · Sinhala</p>
+        <p>Paediatrician. Topic: brain development in the first year of life, and the role of parents.</p>
+        <a class="lecture-join" href="https://us06web.zoom.us/j/85971144644?pwd=Hs9Emyxxsm6AulmQksxkytaZVJ5QNN.1" target="_blank" rel="noopener">Join on Zoom</a>
+      </div>
+      <div class="founder-card lecture-card" data-start="2026-12-18T12:00:00+05:30">
+        <img class="lecture-photo" src="img/faculty/akinkunmi.jpg" alt="Prof Akinkunmi Bola Francis" width="120" height="120" loading="lazy">
+        <div class="lecture-date">Fri 18 December 2026</div>
+        <div class="lecture-meta">Time to be announced</div>
+        <h3>Prof Akinkunmi Bola Francis</h3>
+        <p class="founder-role">Nigeria · English and Yoruba</p>
+        <p>Associate Professor of Paediatrics, University of Medical Sciences, Ondo.</p>
+        <a class="lecture-join" href="https://us06web.zoom.us/j/85971144644?pwd=Hs9Emyxxsm6AulmQksxkytaZVJ5QNN.1" target="_blank" rel="noopener">Join on Zoom</a>
+      </div>
+      <div class="founder-card lecture-card" data-start="2026-12-19T16:30:00+05:30">
+        <img class="lecture-photo" src="img/faculty/zawar.jpg" alt="Dr Smita Prashant Zawar" width="120" height="120" loading="lazy">
+        <div class="lecture-date">Sat 19 December 2026</div>
+        <div class="lecture-meta">4:30 PM India time</div>
+        <h3>Dr Smita Prashant Zawar</h3>
+        <p class="founder-role">India (Pune) · Marathi</p>
+        <p>Consulting Paediatrician and International Board Certified Lactation Consultant. Topic: breastfeeding.</p>
+        <a class="lecture-join" href="https://us06web.zoom.us/j/85971144644?pwd=Hs9Emyxxsm6AulmQksxkytaZVJ5QNN.1" target="_blank" rel="noopener">Join on Zoom</a>
+      </div>
+      <div class="founder-card lecture-card" data-start="2027-01-05T11:00:00-05:00">
+        <div class="lecture-photo lecture-ini" aria-hidden="true">JG</div>
+        <div class="lecture-date">Tue 5 January 2027</div>
+        <div class="lecture-meta">11:00 AM Ecuador time · 9:30 PM India time</div>
+        <h3>Dr Junior Gahona Villegas</h3>
+        <p class="founder-role">Ecuador · Spanish</p>
+        <p>Paediatrician. Topic: kidney care in premature babies, a practical guide for parents.</p>
+        <a class="lecture-join" href="https://us06web.zoom.us/j/85971144644?pwd=Hs9Emyxxsm6AulmQksxkytaZVJ5QNN.1" target="_blank" rel="noopener">Join on Zoom</a>
+      </div>
+      <div class="founder-card lecture-card" data-start="2027-01-10T19:00:00+06:00">
+        <img class="lecture-photo" src="img/faculty/sultana.jpg" alt="Prof Azmeri Sultana" width="120" height="120" loading="lazy">
+        <div class="lecture-date">Sun 10 January 2027</div>
+        <div class="lecture-meta">7:00 PM Bangladesh time · 6:30 PM India time</div>
+        <h3>Prof Azmeri Sultana</h3>
+        <p class="founder-role">Bangladesh · Bengali</p>
+        <p>Paediatric Nephrologist.</p>
+        <a class="lecture-join" href="https://us06web.zoom.us/j/85971144644?pwd=Hs9Emyxxsm6AulmQksxkytaZVJ5QNN.1" target="_blank" rel="noopener">Join on Zoom</a>
+        <p class="lecture-links"><a href="https://www.facebook.com/reel/1176569701568888/" target="_blank" rel="noopener">Meet Prof Sultana (video)</a></p>
+      </div>
+      <div class="founder-card lecture-card" data-start="2027-02-20T14:00:00+03:00">
+        <div class="lecture-photo lecture-ini" aria-hidden="true">SM</div>
+        <div class="lecture-date">Sat 20 February 2027</div>
+        <div class="lecture-meta">2:00 PM East Africa time · 4:30 PM India time</div>
+        <h3>Sileshi Mulatu Tafere</h3>
+        <p class="founder-role">Ethiopia · Amharic or English</p>
+        <p>Assistant Professor of Paediatric and Child Health Nursing, Bahir Dar University. Topic: what children aged 6 to 23 months need to eat.</p>
+        <a class="lecture-join" href="https://us06web.zoom.us/j/85971144644?pwd=Hs9Emyxxsm6AulmQksxkytaZVJ5QNN.1" target="_blank" rel="noopener">Join on Zoom</a>
+      </div>
+    </div>
+
+    <p class="lecture-note"><a href="https://www.facebook.com/jija.muktangan/videos" target="_blank" rel="noopener">All Jija session videos on Facebook</a></p>
+    <p class="lecture-note" style="margin-top:12px">Zoom meeting ID 859 7114 4644 · passcode 674190. General education only, not medical advice.</p>
   </div>
 </section>
 
@@ -780,5 +973,18 @@
   </div>
 </footer>
 
+<script>
+(function(){
+  var now=Date.now(), best=null, bt=Infinity;
+  document.querySelectorAll('.lecture-card[data-start]').forEach(function(c){
+    var t=Date.parse(c.getAttribute('data-start'));
+    if(t+90*60000>now && t<bt){bt=t;best=c;}
+  });
+  if(!best) return;
+  var sec=document.getElementById('next-session');
+  var cl=best.cloneNode(true); cl.classList.add('next-card');
+  sec.querySelector('.next-wrap').appendChild(cl); sec.hidden=false;
+})();
+</script>
 </body>
 </html>
